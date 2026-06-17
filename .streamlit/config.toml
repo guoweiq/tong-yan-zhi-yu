@@ -1,0 +1,23 @@
+[theme]
+# 温馨卡通风格主题配置
+primaryColor = "#FF6B6B"
+backgroundColor = "#FFF8DC"
+secondaryBackgroundColor = "#FFE4E1"
+textColor = "#333333"
+font = "sans serif"
+
+[server]
+# 服务器配置
+port = 8501
+headless = true
+runOnSave = true
+
+[browser]
+# 浏览器配置
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[client]
+# 客户端配置
+showSidebarNavigation = true
+toolbarMode = "minimal"

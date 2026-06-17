@@ -1,0 +1,16 @@
+# 童言稚语播放器 - 依赖列表
+# 版本: v1.5
+# Python 3.8+
+
+# 核心框架
+streamlit>=1.28.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 图像处理（用于生成示例资源图片）
+Pillow>=10.0.0
+
+# 以下为Python标准库，无需安装：
+# sqlite3, hashlib, datetime, json, os, pathlib, base64, wave, struct, math
